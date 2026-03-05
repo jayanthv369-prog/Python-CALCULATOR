@@ -1,0 +1,27 @@
+# Calculator App
+This is a simple Python-based calculator to help users perform basic mathematical operations efficiently.
+
+## About
+This applications helps user to calculate :
+- Additions
+- Subtractions
+- Multiplications
+- Divisions
+- Modulus
+- Square root
+- Exponents
+
+## Features
+- Menu driven interface
+- Stores numbers in lists
+- Beginner-friendly and easy to modify
+
+## Technologies used
+- Python programming language
+
+## Author
+- Jayanth Datta
+
+## License
+This project is for learning purposes.
+
